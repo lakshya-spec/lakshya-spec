@@ -1,4 +1,3 @@
-
 <!-- Animated Hero Banner -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=36&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&height=70&lines=HEY!+I'M+LAKSHYA+SRIVASTAVA;AI+%26+ML+ENGINEER+IN+THE+MAKING;FULL-STACK+%26+CREATIVE+DEVELOPER" alt="Hero Banner" />
@@ -24,7 +23,7 @@
 
 ### 👨‍💻 About Me
 
-```yaml
+<pre>
 name: Lakshya Srivastava
 role: B.Tech CSE (AI & ML) Student
 focus:
@@ -33,3 +32,61 @@ focus:
   - Full-Stack Web & Interactive 3D Development (React, Three.js, Flask)
 community: Visuals Domain @ Microsoft Learn Student Ambassadors (MLSA)
 fun_fact: I build AI tools by day and edit cinematic reels by night.
+</pre>
+
+---
+
+### 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,react,vite,tailwind,threejs,flask,git,github,vscode,linux,pr&perline=8" alt="Tech Stack" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **🛡️ TrustGuard AI** | Cybersecurity scam-investigation platform with real-time analytics & presentation mode. | `React` `Vite` `Tailwind` `Recharts` |
+| **🩺 HealthLens AI** | AI-powered medical document analyzer with OCR processing & Gemini API backend. | `Python` `Flask` `OCR` `Gemini API` |
+| **🌌 3D Gesture Galaxy** | Interactive browser-based 3D particle system controlled by live hand gestures. | `Three.js` `MediaPipe` `JavaScript` |
+| **📚 LeetCode DSA Vault** | Automated daily Java DSA archive with pattern-based organization. | `Java` `Algorithms` `GitHub Actions` |
+
+---
+
+### 📊 Live Coding Analytics
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshya-spec&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
+  <a href="https://leetcode.com/u/4oUaUS9T5B/">
+    <img src="https://leetcard.jacoblin.cool/4oUaUS9T5B?theme=nord&font=JetBrains%20Mono&ext=heatmap" width="48%" alt="LeetCode Stats" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=lakshya-spec&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub Trophies" />
+</p>
+
+---
+
+### 🧊 3D Contribution Skyline
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+</p>
+
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lakshya-spec/lakshya-spec/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/THANKS_FOR_VISITING!-2EA043?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/KEEP_BUILDING!_🚀-FFA116?style=for-the-badge" />
+</p>
