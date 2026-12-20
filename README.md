@@ -43,4 +43,71 @@
 
 <p align="center">
   <a href="https://github.com/lakshya-spec/LeetCode-DSA-Java">
-    <img
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshya-spec&repo=LeetCode-DSA-Java&theme=tokyonight&border_color=00F7FF" width="48%" />
+  </a>
+  <a href="https://github.com/lakshya-spec/Swapify">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshya-spec&repo=Swapify&theme=tokyonight&border_color=00F7FF" width="48%" />
+  </a>
+  <a href="https://github.com/lakshya-spec/TrustGaurd-AI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshya-spec&repo=TrustGaurd-AI&theme=tokyonight&border_color=00F7FF" width="48%" />
+  </a>
+  <a href="https://github.com/lakshya-spec/MindgaurdAI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshya-spec&repo=MindgaurdAI&theme=tokyonight&border_color=00F7FF" width="48%" />
+  </a>
+</p>
+
+---
+
+### 📊 Live Command Center
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshya-spec&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
+  <a href="https://leetcode.com/u/4oUaUS9T5B/">
+    <img src="https://leetcard.jacoblin.cool/4oUaUS9T5B?theme=nord&font=JetBrains%20Mono&ext=heatmap" width="48%" alt="LeetCode Stats" />
+  </a>
+</p>
+
+---
+
+### 🧰 Interactive Arsenal *(Click to Expand)*
+
+<details>
+  <summary><b>⚡ Click to inspect my Tech Stack & Creative Tools</b></summary>
+  <br />
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,react,vite,tailwind,threejs,flask,git,github,vscode,linux,pr&perline=8" alt="Tech Stack" />
+  </p>
+</details>
+
+<details>
+  <summary><b>🔥 Click to view my Recent LeetCode Submissions</b></summary>
+  <br />
+  <p align="center">
+    <a href="https://leetcode.com/u/4oUaUS9T5B/">
+      <img src="https://leetcard.jacoblin.cool/4oUaUS9T5B?theme=nord&font=JetBrains%20Mono&ext=activity" alt="LeetCode Recent Activity" />
+    </a>
+  </p>
+</details>
+
+---
+
+### 🧊 3D Contribution Skyline
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+</p>
+
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lakshya-spec/lakshya-spec/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
+
+---
+
+<!-- Auto-Refreshing Dev Quote -->
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+</p>
